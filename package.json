@@ -78,9 +78,9 @@
     "typography"
   ],
   "devDependencies": {
-    "@babel/core": "7.29.13",
+    "@babel/core": "7.29.16",
     "@babel/preset-env": "7.29.14",
-    "@babel/preset-typescript": "7.29.7",
+    "@babel/preset-typescript": "7.29.16",
     "@changesets/changelog-github": "1.0.1",
     "@changesets/cli": "3.0.3",
     "@cloudfour/eslint-config": "29.0.1",

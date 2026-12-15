@@ -78,7 +78,7 @@
     "typography"
   ],
   "devDependencies": {
-    "@babel/core": "7.29.17",
+    "@babel/core": "7.29.19",
     "@babel/preset-env": "7.29.17",
     "@babel/preset-typescript": "7.29.17",
     "@changesets/changelog-github": "1.0.1",
